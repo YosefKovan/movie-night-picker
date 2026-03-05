@@ -1,10 +1,11 @@
 import "./MovieCard.css";
 import { Link } from "react-router";
 
-function MovieCard({ Year, Title, Runtime, Genre, Language, Images, imdbID }) {
+function MovieCard({ Year, Title, Runtime, Genre, Language, Images, imdbID, Poster }) {
   return (
     <div className="movie-card">
       <div className="img-container">
+        <h2>{Title}</h2>
         <img src={Images[0]} />
       </div>
       <section className="bottom-card-section">

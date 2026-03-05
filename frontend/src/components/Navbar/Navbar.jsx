@@ -1,6 +1,6 @@
 import "./Navbar.css";
 
-function Navbar() {
+function Navbar({value, setValue}) {
   return (
     <nav>
       <section>
@@ -9,7 +9,7 @@ function Navbar() {
       </section>
       <section>
         <form>
-            <input placeholder="Search movie by title..."/>
+            <input placeholder="Search movie by title..." value={value} onChange={(e)=>setValue(e.target.value)}/>
         </form>
       </section>
     </nav>
