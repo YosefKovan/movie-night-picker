@@ -1,0 +1,31 @@
+
+
+.seat-selection-section{
+    display: grid;
+    grid-template-columns: repeat(6, 80px);
+    grid-template-rows: repeat(5, 80px);
+    gap: 2rem;
+    
+}
+
+.seat{
+    border-radius: 10px;
+    text-align: center;
+}
+
+.seat h3{
+    font-size: 1rem;
+}
+
+.seat h2{
+    font-size: 1.5rem;
+}
+
+.taken{
+    background-color: #fb2c36;
+}
+
+.available{
+    background-color: #32d372;
+    cursor: pointer;
+}

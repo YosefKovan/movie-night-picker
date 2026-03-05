@@ -7,7 +7,7 @@ function Navbar({value, setValue}) {
         <h1>Movie Night</h1>
         <h2>Search a movie and pick your seats</h2>
       </section>
-      <section>
+      <section className="input-section">
         <form>
             <input placeholder="Search movie by title..." value={value} onChange={(e)=>setValue(e.target.value)}/>
         </form>

@@ -1,0 +1,106 @@
+
+
+.movie-page-card .img-container{
+    width : 100%;
+    height: auto;
+}
+
+.movie-page-card .img-container{
+  height: 70vh;
+  width: 100%;
+}
+
+.movie-page-card .card-top{
+    display: flex;
+    flex-direction: column;
+}
+
+
+.movie-page-card .img-container img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 25px;
+}
+
+.movie-page-card .card-top .button{
+    margin-top: 1%;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    width: 100%;
+    padding: 1rem;
+    box-sizing: border-box;
+    border-radius: 10px;
+    font-size: 1.4rem;
+    font-weight: 600;
+}
+
+.movie-page-card .card-bottom{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.bubbles-section{
+    margin-top: 2%;
+    display: flex;
+    gap: 2rem;
+}
+
+.bubble{
+    border-radius: 25px;
+    background-color: antiquewhite;
+    font-size: 1.3rem;
+    color: rgb(92, 92, 92);
+    padding: 1rem 2rem;
+    font-weight: 500;
+}
+
+.story-section{
+    font-size: 2rem;
+}
+
+.story-section h2{
+    margin: 0;
+}
+
+.btn-section{
+    display: flex;
+    gap: 1rem;
+}
+
+.btn{
+    text-decoration: none;
+    text-align: center;
+    border-radius: 10px;
+    padding: 1rem 2rem;
+    font-size: 1.6rem;
+    font-weight: 600;
+}
+
+.black-btn{
+    background-color: black;
+    color: white;
+
+}
+
+.grey-btn{
+    background-color: rgb(216, 216, 216);
+    color: black;
+}
+
+.year-id-section{
+    display: flex;
+    gap: 2rem;
+    font-size: 1.3rem;
+}
+
+.year-id-style{
+    flex: 1;
+    background-color: rgb(219, 219, 219);
+    padding: 1rem 2rem;
+    border-radius: 25px;
+    border: 1px black solid;
+}

@@ -5,21 +5,15 @@ import MoviePageCard from "../../components/MoviePageCard/MoviePageCard";
 
 function MoviePage(){
 
-    const {imdbID} = useParams();
-    const movies = useStore((state=>state.movies))
-    
-    function findMovie(){
-        return movies.find((movie)=>movie.imdbId === imdbID)
-    }
-
-
+    const {imdbId} = useParams();
+    const movies = useStore((state=>state.movies));
+   
     return(
         <section>
             <div className="top">
-
             </div>
             <div className="bottom">
-                <MoviePageCard {...findMovie()}/>
+                <MoviePageCard {...movies.find((movie)=>String(movie.imdbID) === String(imdbId))}/>
             </div>
         </section>
     )

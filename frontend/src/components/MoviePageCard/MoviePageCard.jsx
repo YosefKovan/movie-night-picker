@@ -3,8 +3,6 @@ import { Link } from "react-router";
 
 function MoviePageCard(movieData){
     
-    console.log(movieData);
-    
 
     return(
         <section className="movie-page-card">
@@ -12,31 +10,31 @@ function MoviePageCard(movieData){
                 <div className="img-container">
                    <img src={movieData.Images[0]}/>
                 </div>
-                <Link>Choose seats</Link>
+                <Link className="button" to={`/seats/${movieData.imdbID}`}>Choose seats</Link>
             </div>
             <div className="card-bottom">
-                <section className="bubbles">
-                    <div>{movieData.imdbRating}</div>
-                    <div>{movieData.imdbVotes}</div>
-                    <div>{movieData.Metascore}</div>
+                <section className="bubbles-section">
+                    <div className="bubble">IMDB : {movieData.imdbRating}</div>
+                    <div className="bubble">VOTES : {movieData.imdbVotes}</div>
+                    <div className="bubble">Metascore : {movieData.Metascore}</div>
                 </section>
                 <section className="story-section">
                     <h2>Story</h2>
                     <p>{movieData.Plot}</p>
                 </section>
                 <section className="year-id-section">
-                    <div className="">
+                    <div className="year-id-style">
                         <h2>Movie ID</h2>
                         <span>{movieData.imdbID}</span>
                     </div>
-                    <div className="">
+                    <div className="year-id-style">
                         <h2>Year</h2>
                         <span>{movieData.Year}</span>
                     </div>
                 </section>
                 <section className="btn-section">
-                    <Link>Go to Seats</Link>
-                    <Link>Back to list</Link>
+                    <Link className="btn black-btn" to={`/seats/${movieData.imdbID}`}>Go to Seats</Link>
+                    <Link className="btn grey-btn" to="/">Back to list</Link>
                 </section>
             </div>
         </section>
